@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form tapsirma</title>
+    </head>
+    <body>
+        <!--2-tapsirma-->
+        <form>
+            <h4>qaysi biri</h4>
+            <input type="radio" name="status" id="qiz">
+            <label for="qiz">qiz</label>
+            <br>
+            <input type="radio" name="status" id="bala">
+            <label for="bala">bala</label>
+            <br>
+            
+
+
+        </form>
+    </body>
+</html>
